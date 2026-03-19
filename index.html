@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shiv Traders</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Navbar -->
+<nav id="navbar" class="fixed w-full bg-white/90 backdrop-blur shadow-sm z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-blue-600">Shiv Traders</h1>
+
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="#home" class="hover:text-blue-500">Home</a></li>
+      <li><a href="#about" class="hover:text-blue-500">About</a></li>
+      <li><a href="#products" class="hover:text-blue-500">Products</a></li>
+      <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <div id="mobile-menu" class="hidden flex flex-col bg-white px-4 pb-4 md:hidden">
+    <a href="#home" class="py-2">Home</a>
+    <a href="#about" class="py-2">About</a>
+    <a href="#products" class="py-2">Products</a>
+    <a href="#contact" class="py-2">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="h-screen flex items-center justify-center text-center bg-cover bg-center"
+style="background-image:url('https://images.unsplash.com/photo-1607083206968-13611e3d76db');">
+
+  <div class="bg-black/50 p-8 rounded-xl text-white">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Welcome to Shiv Traders</h2>
+    <p class="mb-6">Quality Products • Trusted Service • Best Prices</p>
+    <a href="#products" class="bg-blue-600 px-6 py-2 rounded hover:bg-blue-700">
+      View Products
+    </a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-16 max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+  
+  <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df" class="rounded-xl shadow-lg">
+
+  <div>
+    <h2 class="text-3xl font-bold mb-4">About Shiv Traders</h2>
+    <p class="mb-4">
+      Shiv Traders is a trusted local shop providing high-quality products for daily and business needs.
+    </p>
+    <p>
+      We focus on reliability, affordability, and customer satisfaction. Our goal is to serve the community with the best products.
+    </p>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-12 bg-blue-50">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 text-center px-4">
+    
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-bold text-lg">Quality Products</h3>
+      <p class="text-sm">Only the best quality items available</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-bold text-lg">Affordable Prices</h3>
+      <p class="text-sm">Best market rates guaranteed</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-bold text-lg">Trusted Service</h3>
+      <p class="text-sm">Serving customers with honesty</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="py-16 px-4 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Our Products</h2>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <!-- Product Card -->
+    <div class="bg-white rounded-xl shadow hover:shadow-xl transition overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" class="h-48 w-full object-cover">
+      <div class="p-4">
+        <h3 class="font-bold">Building Materials</h3>
+        <p class="text-sm">Cement, bricks, and construction items</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow hover:shadow-xl transition overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db" class="h-48 w-full object-cover">
+      <div class="p-4">
+        <h3 class="font-bold">Electrical Items</h3>
+        <p class="text-sm">Wires, switches, lighting products</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow hover:shadow-xl transition overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" class="h-48 w-full object-cover">
+      <div class="p-4">
+        <h3 class="font-bold">Hardware Tools</h3>
+        <p class="text-sm">All types of tools available</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16 max-w-5xl mx-auto px-4">
+  <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <div>
+      <p class="mb-2">📞 +91 9876543210</p>
+      <p class="mb-4">📍 Shikohabad, Uttar Pradesh</p>
+      <p>Visit our shop for the best deals!</p>
+    </div>
+
+    <form id="contact-form" class="space-y-4">
+      <input type="text" id="name" placeholder="Your Name" class="w-full p-3 border rounded">
+      <input type="email" id="email" placeholder="Your Email" class="w-full p-3 border rounded">
+      <textarea id="message" placeholder="Message" class="w-full p-3 border rounded"></textarea>
+      <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 w-full">
+        Send Message
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white text-center py-6">
+  <p class="font-semibold">Shiv Traders</p>
+  <p class="text-sm">© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
